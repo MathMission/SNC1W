@@ -1,0 +1,39 @@
+\documentclass{mmebernatchez}
+\lecon{A.4}\titrelecon{Projet : un site Web sur les circuits électriques}\typedoc{Activité facultative}\credit{Nelsa Beites}
+\begin{document}
+
+
+\begin{aretenir}[Objectif]
+En équipe, créez une \textbf{page Web} qui présente les circuits électriques étudiés en classe (leçons 2.5 à 2.7). Pour chaque circuit, vous filmez une démonstration commentée, vous rédigez une explication et vous intégrez le tout dans une page codée en \textbf{HTML} (CSS au choix).
+\end{aretenir}
+\partie{A}{Démarche}
+\begin{enumerate}[itemsep=1pt]
+\item \textbf{Les vidéos :} filmez et expliquez chaque circuit de la liste de contrôle, avec les mesures au voltmètre ou à l'ampèremètre.
+\item \textbf{Les descriptions :} décrivez le fonctionnement et les observations de chaque circuit.
+\item \textbf{Le codage :} intégrez les vidéos et les descriptions dans une page HTML structurée, puis publiez-la avec un hébergeur gratuit (par exemple GitHub Pages). Chaque membre doit pouvoir expliquer chaque ligne du code.
+\end{enumerate}
+\begin{center}\begin{minipage}{0.92\linewidth}\small\ttfamily\begin{tabbing}
+<!DOCTYPE html>\\
+<html lang="fr">\\
+<head><meta charset="utf-8"><title>Nos circuits électriques</title></head>\\
+<body>\\
+\quad <h1>Les circuits électriques</h1>\\
+\quad <h2>Deux ampoules en série</h2>\\
+\quad <video src="serie.mp4" controls width="480"></video>\\
+\quad <p>Avec le voltmètre, on observe que la tension de la pile se partage...</p>\\
+\quad <!-- Copier le bloc h2 + video + p pour chaque circuit -->\\
+</body>\\
+</html>
+\end{tabbing}\end{minipage}\end{center}
+\Needspace{15\baselineskip}\partie{B}{Liste de contrôle — niveau 3 (tous les éléments sont requis)}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{|X|c|c|c|}\hline\rowcolor{papier}\textbf{Section} & \textbf{Explication écrite} & \textbf{Titre} & \textbf{Vidéo intégrée}\\\hline \textbf{Deux ampoules en parallèle :} montrer avec un voltmètre les propriétés de la tension dans un circuit en parallèle. & $\square$ & $\square$ & $\square$\\\hline \textbf{Deux ampoules en série :} montrer avec un voltmètre les propriétés de la tension dans un circuit en série. & $\square$ & $\square$ & $\square$\\\hline \textbf{Une DEL en série :} montrer l'effet de varier la résistance (au moins deux résistances différentes). & $\square$ & $\square$ & $\square$\\\hline \textbf{Deux DEL en série :} montrer que si on ouvre le circuit, les deux DEL s'éteignent. & $\square$ & $\square$ & $\square$\\\hline \textbf{Deux DEL en parallèle :} montrer que si on ouvre une branche, une seule DEL s'éteint. & $\square$ & $\square$ & $\square$\\\hline\end{tabularx}\end{center}
+\partie{C}{Liste de contrôle — niveau 4 (4$-$ : un élément ; 4 : deux ; 4$+$ : trois)}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{|X|c|c|c|}\hline\rowcolor{papier}\textbf{Section} & \textbf{Explication écrite} & \textbf{Titre} & \textbf{Vidéo intégrée}\\\hline \textbf{Carte lumineuse :} chaque membre montre sa carte de souhaits avec ruban de cuivre, pile de 3~V et DEL (activité A.3). & $\square$ & $\square$ & $\square$\\\hline \textbf{Feux de circulation :} un micro:bit programmé en MicroPython contrôle des DEL ; le code est modifié et la modification est expliquée. & $\square$ & $\square$ & $\square$\\\hline \textbf{Circuit original :} un circuit créatif qui illustre une propriété électrique différente des précédentes. & $\square$ & $\square$ & $\square$\\\hline\end{tabularx}\end{center}
+\Needspace{15\baselineskip}\partie{D}{Grille d'évaluation}
+\begin{center}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{|p{2.6cm}|X|X|X|X|}\hline\rowcolor{papier}\textbf{Critère} & \textbf{Niveau 1} & \textbf{Niveau 2} & \textbf{Niveau 3} (tous les éléments de la partie B) & \textbf{Niveau 4} (éléments de la partie C)\\\hline
+Connaissances (explication des concepts) & explications incomplètes, compréhension limitée & compréhension partielle, lacunes & explications claires, bonne compréhension & explications détaillées et précises, maîtrise approfondie\\\hline
+Communication (vidéos et site Web) & vidéos peu claires, site peu organisé & compréhensibles, manquent de fluidité & vidéos claires, site structuré & vidéos engageantes, excellente présentation\\\hline
+Application (circuits) & fonctionnent rarement & fonctionnent partiellement & tous fonctionnent selon les consignes & parfaits, éléments créatifs ou supplémentaires\\\hline
+\end{tabularx}\end{center}
+Pour tous les niveaux : chaque élève doit pouvoir expliquer chaque ligne de code de la page Web.
+\end{document}
