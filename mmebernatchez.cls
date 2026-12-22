@@ -22,7 +22,7 @@
 \usetikzlibrary{calc,arrows.meta}
 \RequirePackage[most]{tcolorbox}
 \RequirePackage{enumitem}
-\RequirePackage{array}\RequirePackage{tabularx}
+\RequirePackage{array}\RequirePackage{tabularx}\RequirePackage[version=4]{mhchem}
 \RequirePackage{multicol}
 \RequirePackage{etoolbox}
 \RequirePackage{needspace}
