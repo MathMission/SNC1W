@@ -1,0 +1,23 @@
+\documentclass{mmebernatchez}
+\lecon{3.1}\titrelecon{Les écosystèmes et le transfert d'énergie}\typedoc{Notes de cours}\credit{Nelsa Beites}
+\begin{document}
+
+
+\begin{aretenir}
+Un \textbf{écosystème} comprend les êtres vivants d'un milieu (facteurs \textbf{biotiques} : plantes, animaux, champignons, bactéries) et leur environnement non vivant (facteurs \textbf{abiotiques} : lumière, eau, température, sol, air).\par
+\textbf{Photosynthèse} (producteurs) : \ dioxyde de carbone $+$ eau $\xrightarrow{\text{lumière}}$ glucose $+$ oxygène\par
+\textbf{Respiration cellulaire} (tous les êtres vivants) : \ glucose $+$ oxygène $\rightarrow$ dioxyde de carbone $+$ eau $+$ énergie
+\end{aretenir}
+\begin{aretenir}[Les chaînes et les réseaux alimentaires]
+Une \textbf{chaîne alimentaire} montre qui mange qui ; les flèches indiquent la direction de l'énergie. \textbf{Producteurs} (plantes), \textbf{consommateurs} primaires (herbivores), secondaires et tertiaires (carnivores, omnivores), \textbf{décomposeurs} (bactéries, champignons). Un \textbf{réseau alimentaire} relie plusieurs chaînes.
+\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\foreach \t/\i in {Soleil/0,Herbe/1,Sauterelle/2,Grenouille/3,Serpent/4,Faucon/5}{\node[draw,rounded corners,fill=papier,minimum width=1.7cm] (n\i) at (2.9*\i,0) {\t};}\foreach \a/\b in {0/1,1/2,2/3,3/4,4/5}{\draw[->,thick] (n\a)--(n\b);}\end{tikzpicture}\end{center}
+\end{aretenir}
+\begin{aretenir}[La pyramide d'énergie]
+À chaque niveau trophique, environ \textbf{10~\%} de l'énergie est transférée au niveau suivant ; le reste est utilisé pour vivre ou perdu sous forme de chaleur. C'est pourquoi il y a peu de prédateurs au sommet.
+\begin{center}\begin{tikzpicture}[scale=1,every node/.style={font=\small}]\draw[fill=green!25] (-3,0)--(3,0)--(2.2,1)--(-2.2,1)--cycle;\node at (0,0.5){Producteurs : 10\,000 kJ};\draw[fill=yellow!30] (-2.2,1)--(2.2,1)--(1.45,2)--(-1.45,2)--cycle;\node at (0,1.5){Consommateurs I : 1000 kJ};\draw[fill=orange!30] (-1.45,2)--(1.45,2)--(0.75,3)--(-0.75,3)--cycle;\node at (0,2.5){C. II : 100 kJ};\draw[fill=red!25] (-0.75,3)--(0.75,3)--(0,3.9)--cycle;\node at (0,3.3){10 kJ};\end{tikzpicture}\end{center}
+\end{aretenir}
+\begin{exemple}[La règle de 10~\%]
+Des producteurs captent 50\,000~kJ. Combien d'énergie atteint les consommateurs tertiaires ?
+\rep{20pt}{$50\,000\to5000\to500\to50$ kJ}
+\end{exemple}
+\end{document}

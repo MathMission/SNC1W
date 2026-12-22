@@ -1,0 +1,21 @@
+\documentclass{mmebernatchez}
+\lecon{3.3}\titrelecon{Les populations et les écosystèmes durables}\typedoc{Notes de cours}\credit{Nelsa Beites}
+\begin{document}
+
+
+\begin{aretenir}
+Une \textbf{population} est un groupe d'individus d'une même espèce dans un même milieu. Sa taille dépend des naissances, des décès et des migrations.\par
+\textbf{Facteurs limitatifs :} ce qui limite la croissance d'une population : nourriture, eau, espace, prédateurs, maladies, climat.\par
+\textbf{Capacité limite :} la plus grande population qu'un milieu peut soutenir de façon durable.\par
+Un écosystème est \textbf{durable} s'il peut se maintenir en équilibre à long terme. Il se rétablit après une perturbation (incendie, inondation) par la \textbf{succession écologique}.
+\end{aretenir}
+\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,width=9cm,height=4.6cm,xmin=0,xmax=20,ymin=0,ymax=1200,xlabel={Temps (années)},ylabel={Population},ticklabel style={font=\tiny}]\addplot[reponse,line width=1.2pt,domain=0:20,samples=80]{1000/(1+30*exp(-0.5*x))};\addplot[black,dashed,domain=0:20]{1000};\node[font=\scriptsize,above] at (axis cs:4,1000){capacité limite};\end{axis}\end{tikzpicture}\end{center}
+\begin{exemple}[Le lièvre et le lynx]
+Les populations de lièvres d'Amérique et de lynx du Canada varient en cycles d'environ 10 ans. Explique pourquoi.
+\rep{40pt}{Quand les lièvres sont nombreux, les lynx ont beaucoup de nourriture et leur population augmente. Ils mangent alors plus de lièvres, dont la population diminue ; ensuite, les lynx manquent de nourriture et diminuent, ce qui permet aux lièvres d'augmenter de nouveau.}
+\end{exemple}
+\begin{exemple}[Les savoirs autochtones]
+Les peuples autochtones gèrent les ressources selon le principe de penser aux sept générations futures. Comment ce principe favorise-t-il la durabilité ?
+\rep{25pt}{On ne prélève que ce dont on a besoin et on laisse assez de ressources pour que les populations se renouvellent.}
+\end{exemple}
+\end{document}
