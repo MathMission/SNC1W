@@ -1,0 +1,52 @@
+\documentclass{mmebernatchez}
+\lecon{A.1}\titrelecon{Projet : un emoji des éléments en p5.js}\typedoc{Activité facultative}\credit{Nelsa Beites}
+\begin{document}
+
+
+\begin{aretenir}[Le défi]
+Crée un \textbf{emoji interactif} dont l'apparence et le comportement sont inspirés des \textbf{propriétés} d'un élément du tableau périodique. Ton emoji est programmé en \textbf{p5.js} (editor.p5js.org) et contient des \textbf{commentaires cachés} qui présentent ton élément. Ce projet facultatif peut remplacer ou enrichir une tâche du portfolio de l'unité de chimie (lien avec les leçons 1.2 et 1.4).
+\end{aretenir}
+\partie{A}{La recherche}
+Remplis au moins deux fiches de recherche, avec des \textbf{sources fiables} différentes. Pour chaque source, justifie pourquoi tu lui fais confiance (auteur, date, organisme, références). Prends tes notes dans tes propres mots ou entre guillemets.
+\partie{B}{Le design}
+\begin{enumerate}[itemsep=1pt]
+\item Ton design doit être basé sur au moins \textbf{deux propriétés physiques} (ex. : un point de fusion bas fait « transpirer » l'emoji ; un métal brillant a une couleur argentée).
+\item Ton design doit être basé sur au moins \textbf{deux propriétés chimiques} (ex. : si l'élément réagit avec l'oxygène, appuyer sur la touche O fait disparaître l'emoji).
+\item Fais un croquis annoté de ton emoji et de son interactivité avant de programmer.
+\end{enumerate}
+\partie{C}{Les informations cachées dans le code}
+Dans les commentaires (lignes qui commencent par \texttt{//}) : nom, symbole, numéro atomique, masse atomique, densité, point de fusion, point d'ébullition, état à la température ambiante, histoire de la découverte et faits intéressants.
+\begin{center}\begin{minipage}{0.92\linewidth}\small\ttfamily\begin{tabbing}
+// Élément : Sodium (Na) — numéro atomique 11, masse atomique 22,99 u\\
+// Densité : 0,97 g/cm³ — fusion : 98 °C — ébullition : 883 °C — solide à 20 °C\\
+// Découvert par Humphry Davy en 1807, par électrolyse de la soude caustique\\
+// Fait : le sodium réagit violemment avec l'eau et se conserve dans l'huile\\[4pt]
+let x = 200;\\
+function setup() \{ createCanvas(400, 400); \}\\
+function draw() \{\\
+\quad background(220);\\
+\quad fill(230, 230, 240); // gris argenté : métal brillant\\
+\quad circle(x, 200, 160);\\
+\quad // ... yeux, bouche, accessoires\\
+\}\\
+function keyPressed() \{\\
+\quad if (key === 'e') \{ /* réaction avec l'eau : l'emoji explose ! */ \}\\
+\}
+\end{tabbing}\end{minipage}\end{center}
+\partie{D}{À remettre}
+\begin{enumerate}[itemsep=0pt]
+\item Deux fiches de recherche. \item Le lien vers ton code p5.js. \item Le questionnaire de justification du design.
+\end{enumerate}
+\begin{question}Propriété physique \no1 : \blanc{6cm}{}\par Explique le lien avec ton design.\rep{40pt}{}\end{question}
+\begin{question}Propriété physique \no2 : \blanc{6cm}{}\par Explique le lien avec ton design.\rep{40pt}{}\end{question}
+\begin{question}Propriété chimique \no1 : \blanc{6cm}{}\par Explique le lien avec ton design et l'interactivité.\rep{40pt}{}\end{question}
+\begin{question}Propriété chimique \no2 : \blanc{6cm}{}\par Explique le lien avec ton design et l'interactivité.\rep{40pt}{}\end{question}
+\begin{question}Fais un croquis à la main de ton emoji, avec des notes qui expliquent le design et l'interactivité.\rep{150pt}{}\end{question}
+\begin{aretenir}[Grille d'évaluation (suggestion)]
+\begin{tabular}{|p{5cm}|p{9.5cm}|}\hline\rowcolor{papier}Critère & Indicateurs\\\hline
+Recherche (validité des sources) & au moins 2 sources fiables, justifiées\\\hline
+Connaissance (propriétés) & 2 propriétés physiques et 2 chimiques exactes et bien expliquées\\\hline
+Communication (code et commentaires) & informations complètes, code commenté et lisible\\\hline
+Rapprochement (design) & liens clairs et créatifs entre les propriétés et l'emoji\\\hline\end{tabular}
+\end{aretenir}
+\end{document}

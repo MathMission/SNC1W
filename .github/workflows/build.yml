@@ -6,6 +6,7 @@ on:
     paths:
       - 'unite*/**.tex'
       - 'examen/**.tex'
+      - 'activites/**.tex'
       - 'mmebernatchez.cls'
       - 'build.sh'
   workflow_dispatch:
