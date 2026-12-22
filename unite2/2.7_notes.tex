@@ -1,0 +1,28 @@
+\documentclass{mmebernatchez}
+\lecon{2.7}\titrelecon{Les circuits en série et en parallèle}\typedoc{Notes de cours}\credit{Nelsa Beites}
+\begin{document}
+
+
+\partie{A}{Le circuit en série}
+\begin{center}\begin{circuitikz}[scale=0.7,transform shape]\draw (0,0) to[battery1,l=$V_T$] (0,3) to[R,l=$R_1$] (3,3) to[R,l=$R_2$] (6,3) to[R,l=$R_3$] (6,0) -- (0,0);\end{circuitikz}\end{center}
+\begin{aretenir}
+Un seul chemin pour le courant.\par
+$I_T=I_1=I_2=I_3$ \ (le courant est le \textbf{même} partout) \qquad $V_T=V_1+V_2+V_3$ \qquad $R_T=R_1+R_2+R_3$\par
+Si une ampoule grille, \textbf{tout} le circuit s'éteint. Plus on ajoute de résistances, plus le courant \textbf{diminue}.
+\end{aretenir}
+\partie{B}{Le circuit en parallèle}
+\begin{center}\begin{circuitikz}[scale=0.7,transform shape]\draw (0,0) to[battery1,l=$V_T$] (0,3) -- (6,3); \draw (2,3) to[R,l=$R_1$] (2,0); \draw (4,3) to[R,l=$R_2$] (4,0); \draw (6,3) to[R,l=$R_3$] (6,0) -- (0,0);\end{circuitikz}\end{center}
+\begin{aretenir}
+Plusieurs chemins (branches).\par
+$V_T=V_1=V_2=V_3$ \ (la tension est la \textbf{même} dans chaque branche) \qquad $I_T=I_1+I_2+I_3$ \qquad $\dfrac1{R_T}=\dfrac1{R_1}+\dfrac1{R_2}+\dfrac1{R_3}$\par
+Si une ampoule grille, les autres restent allumées. Plus on ajoute de branches, plus la résistance totale \textbf{diminue} et plus le courant total \textbf{augmente}. Les maisons sont câblées en parallèle.
+\end{aretenir}
+\begin{exemple}[En série]
+Trois résistances de 10~$\Omega$, 20~$\Omega$ et 30~$\Omega$ sont en série sur une pile de 12~V. Trouve $R_T$, $I$ et la tension aux bornes de chaque résistance.
+\rep{30pt}{$R_T=60\ \Omega$ ; $I=0{,}2$ A ; $V_1=2$ V, $V_2=4$ V, $V_3=6$ V (somme : 12 V)}
+\end{exemple}
+\begin{exemple}[En parallèle]
+Deux résistances de 6~$\Omega$ et 12~$\Omega$ sont en parallèle sur 12~V. Trouve le courant dans chaque branche, le courant total et $R_T$.
+\rep{30pt}{$I_1=2$ A ; $I_2=1$ A ; $I_T=3$ A ; $R_T=\frac{12}3=4\ \Omega$ \ (ou $\frac1{R_T}=\frac16+\frac1{12}=\frac14$)}
+\end{exemple}
+\end{document}

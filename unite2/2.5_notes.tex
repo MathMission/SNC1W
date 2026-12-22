@@ -1,0 +1,28 @@
+\documentclass{mmebernatchez}
+\lecon{2.5}\titrelecon{Le courant, la tension et la résistance}\typedoc{Notes de cours}\credit{Nelsa Beites}
+\begin{document}
+
+
+\begin{aretenir}
+Un \textbf{circuit électrique} est un chemin fermé dans lequel les électrons circulent. Il comprend une \textbf{source} (pile), des \textbf{conducteurs} (fils), une \textbf{charge} (ampoule, résistance) et souvent un \textbf{interrupteur}.
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{|p{2.4cm}|X|p{1.2cm}|p{1.6cm}|p{2.4cm}|}\hline\rowcolor{papier}\textbf{Grandeur} & \textbf{Définition} & \textbf{Symbole} & \textbf{Unité} & \textbf{Instrument}\\\hline Courant & \blanclong{quantité de charges qui passent en un point par seconde} & $I$ & ampère (A) & ampèremètre (en série)\\\hline Tension (différence de potentiel) & \blanclong{énergie fournie à chaque charge par la source} & $V$ & volt (V) & voltmètre (en parallèle)\\\hline Résistance & \blanclong{opposition au passage du courant} & $R$ & ohm ($\Omega$) & ohmmètre\\\hline\end{tabularx}\end{center}
+\end{aretenir}
+\begin{aretenir}[Les symboles]
+\begin{center}\begin{circuitikz}[scale=0.8,transform shape]
+\draw (0,0) to[battery1] (1.6,0) node[below=8pt,xshift=-22pt]{pile};
+\draw (2.6,0) to[lamp] (4.2,0) node[below=8pt,xshift=-22pt]{ampoule};
+\draw (5.2,0) to[R] (6.8,0) node[below=8pt,xshift=-22pt]{résistance};
+\draw (7.8,0) to[nos] (9.4,0) node[below=8pt,xshift=-22pt]{interrupteur};
+\draw (10.4,0) to[ammeter] (12,0) node[below=8pt,xshift=-22pt]{ampèremètre};
+\draw (13,0) to[voltmeter] (14.6,0) node[below=8pt,xshift=-22pt]{voltmètre};
+\end{circuitikz}\end{center}
+\end{aretenir}
+\begin{exemple}[Analogie de l'eau]
+Compare un circuit électrique à un système de tuyaux d'eau.
+\rep{35pt}{La pile est la pompe (tension = pression) ; le courant est le débit d'eau ; la résistance est un tuyau étroit ; les fils sont les tuyaux.}
+\end{exemple}
+\begin{exemple}[Les facteurs de la résistance]
+De quoi dépend la résistance d'un fil ?
+\rep{25pt}{Du matériau, de la longueur (plus long : plus de résistance), de l'épaisseur (plus mince : plus de résistance) et de la température (plus chaud : plus de résistance).}
+\end{exemple}
+\end{document}
