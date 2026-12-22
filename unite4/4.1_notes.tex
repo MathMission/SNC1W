@@ -1,0 +1,29 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{Le ciel nocturne et les mouvements de la Terre et de la Lune}\typedoc{Notes de cours}\credit{Nelsa Beites}
+\begin{document}
+
+
+\begin{aretenir}
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Rotation} de la Terre sur son axe : 24~h ; elle cause le \textbf{jour et la nuit} et le mouvement apparent du Soleil et des étoiles d'est en ouest.
+\item \textbf{Révolution} de la Terre autour du Soleil : environ 365,25 jours. Avec l'\textbf{inclinaison} de l'axe (23,5$^\circ$), elle cause les \textbf{saisons}.
+\item Une \textbf{constellation} est un groupe d'étoiles qui forme un motif dans le ciel (la Grande Ourse, Orion, Cassiopée). Les peuples autochtones ont leurs propres constellations et récits (par exemple, la constellation du Pêcheur chez les Anishinaabe, qui correspond à la Grande Ourse).
+\item L'étoile \textbf{Polaris} (étoile Polaire) indique le nord et semble immobile.
+\end{itemize}
+\end{aretenir}
+\begin{aretenir}[Les phases de la Lune et les éclipses]
+La Lune tourne autour de la Terre en environ 29,5 jours. Nous voyons la partie éclairée par le Soleil : nouvelle lune, croissant, premier quartier, gibbeuse, pleine lune, puis décroissante.\par
+\textbf{Éclipse solaire :} la Lune passe entre le Soleil et la Terre (à la nouvelle lune). \textbf{Éclipse lunaire :} la Terre passe entre le Soleil et la Lune (à la pleine lune).
+\end{aretenir}
+\begin{center}\begin{tikzpicture}[scale=0.9]
+\fill[yellow!70!orange] (-5,0) circle (0.6) node[below=12pt,font=\small]{Soleil};
+\draw[->,thick,orange] (-4.2,0.3)--(-3.2,0.3);\draw[->,thick,orange] (-4.2,-0.3)--(-3.2,-0.3);
+\shade[ball color=blue!50] (0,0) circle (0.5);\node[font=\small] at (0,-0.8){Terre};
+\draw[dashed] (0,0) circle (2.2);
+\foreach \a/\n in {0/nouvelle,90/1\textsuperscript{er} quartier,180/pleine,270/dernier quartier}{\fill[gray!60] ({180+\a}:2.2) circle (0.22);\fill[white] ({180+\a}:2.2) ++(90:0.22) arc (90:270:0.22) -- cycle;\node[font=\scriptsize] at ({180+\a}:3.1){\n};}
+\end{tikzpicture}\end{center}
+\begin{exemple}[Les saisons]
+Pourquoi fait-il plus chaud en été au Canada, même si la Terre est légèrement plus loin du Soleil en juillet ?
+\rep{35pt}{En été, l'hémisphère Nord est incliné vers le Soleil : les rayons arrivent plus directement (concentrés sur une plus petite surface) et les journées sont plus longues.}
+\end{exemple}
+\end{document}
